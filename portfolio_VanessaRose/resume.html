@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+    <title>Resume | Vanessa Rose</title>
+</head>
+<body>
+    <header>
+        <div id="left_header">
+            <h1 id="logo_container">Vanessa Rose</h1>
+            <h2>
+                <nav id="page_nav">
+                    <a href="resume.html">Resume</a>
+                    <a href="cover-letter.html">Cover Letter</a>
+                    <a href="career-goals.html">Career Goals</a>
+                </nav>
+            </h2>
+        </div>
+        
+        <nav class="jump_menu">
+            <h3>
+                <span id="jump_to">Quick Links ▾</span>
+            </h3>
+            <ul>
+                <li><a href="#about_me">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#work_experience">Work Experience</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <main>
+
+        <section id="about_me">
+            <img src="images/holding_resume.svg" alt="Holding resume" id="holding_resume" >
+            <div id="about_me_content">
+                <h3>About Me</h3>
+                <article>
+                    <p>My interest in technology began nearly a decade ago when I first became curious about coding and experimented with HTML. Although my professional journey took time to develop, I continued learning and exploring different areas of technology.</p> 
+                    <p>In 2022, I completed a data science bootcamp with <span style="font-weight: bold;">Woz U</span>, where I developed an interest in data analysis and programming. In 2024, I earned the CompTIA CySA+ certification through <span style="font-weight: bold;">Per Scholas</span>, followed by the CompTIA A+ certification through <span style="font-weight: bold;">Year Up</span>. <br>These experiences helped me transition into my first professional IT role at <span style="text-shadow: 0 0 4px lightskyblue;">LinkedIn</span>, where I gained hands on technical support experience.</p>
+                    <p>After LinkedIn, I joined the UBS Talent Accelerator program through <span><strong>mThree</strong></span>, continuing to build my experience in technology and information security while pursuing my bachelor's degree at <span style="font-weight: bold;">WGU</span>.</p> 
+                    <p>My journey has taught me the value of persistence, curiosity, and continuous learning. I am continuing to develop my technical skills in programming, problem solving, and cybersecurity as I work toward my long term career goals.</p>
+                </article>
+            </div>
+        </section>
+        <hr>
+        <div id="my_history">
+            <section id="skills">
+                <div id="skills1">
+                    <h4>Skills</h4>
+                    <ul>
+                        <li>Python</li>
+                        <li>SQL</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </div>
+                <div id="skills2">
+                    <ul>
+                        <li>Linux</li>
+                        <li>IT Support</li>
+                        <li>Root Cause Analysis</li>
+                        <li>Cybersecurity Principles</li>
+                        <li>Data Analysis</li>
+                    </ul>
+                </div>
+            </section>
+            <section id="certifications">
+                <h4>Certifications</h4>
+                <ul>
+                    <li>AWS Certified Cloud Practitioner</li>
+                    <li>CompTIA CySA+</li>
+                    <li>CompTIA A+</li>
+                    <li>CompTIA Network+</li>
+                    <li>Splunk Certified User</li>
+                </ul>
+            </section>
+            <section class="tables">
+                <div id="work_experience">
+                    <table class="work_education">
+                        <caption><em>Work Experience</em></caption>
+                        <tr>
+                            <th>Position</th>
+                            <th>Company</th>
+                            <th>Focus Area</th>
+                            <th>Key Skills</th>
+                        </tr>
+                        <tr>
+                            <td>Tech Lounge Intern</td>
+                            <td>LinkedIn</td>
+                            <td>IT Support</td>
+                            <td>Troubleshooting, hardware support, account access</td>
+                        </tr>
+                        <tr>
+                            <td>IT Support / Asset Management</td>
+                            <td>Carlyle</td>
+                            <td>IT Operations</td>
+                            <td>Asset tracking, hardware support, device management</td>
+                        </tr>
+                        <tr>
+                            <td>CISO Business Analyst</td>
+                            <td>UBS</td>
+                            <td>Access Control</td>
+                            <td>Business analysis, security operations, documentation</td>
+                        </tr>
+                    </table>
+                </div>
+                <div id="education">
+                    <table class="work_education">
+                        <caption><em>Education</em></caption>
+                        <tr>
+                            <th>Program</th>
+                            <th>Institution</th>
+                            <th>Area of Study</th>
+                        </tr>
+                        <tr>
+                            <td>Data Science Bootcamp</td>
+                            <td>Woz U, SCI Texas</td>
+                            <td>Data Science</td>
+                        </tr>
+                        <tr>
+                            <td>Cybersecurity Training</td>
+                            <td>Per Scholas</td>
+                            <td>Cybersecurity</td>
+                        </tr>
+                        <tr>
+                            <td>IT Training</td>
+                            <td>Year Up</td>
+                            <td>IT Support/ Help Desk</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+        </div>
+        <hr>
+    </main>
+    <footer>
+        <div id="current-date"></div>
+        <p>© 2026 Vanessa Rose</p>
+    </footer>
+    <script>
+    document.getElementById("current-date").textContent = new Date().toLocaleDateString();
+
+    console.log("Welcome to Vanessa's portfolio!");
+    </script>
+</body>
+</html>
